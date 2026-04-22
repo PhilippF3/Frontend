@@ -1,0 +1,1 @@
+import{H as e}from"./D5WAUaBU.js";import"./D2Abdgl-.js";var t=`current_user`;function n(){let n=typeof localStorage<`u`?localStorage.getItem(t):null,{subscribe:r,set:i}=e(n?JSON.parse(n):null);return{subscribe:r,login(e){localStorage.setItem(t,JSON.stringify(e)),i(e)},logout(){localStorage.removeItem(t),i(null)}}}var r=n();export{r as t};
